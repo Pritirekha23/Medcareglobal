@@ -81,12 +81,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
 
@@ -130,12 +130,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
 
@@ -156,12 +156,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
 
@@ -180,12 +180,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
 
@@ -204,12 +204,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
             {/* Floating WhatsApp Button */}
@@ -218,12 +218,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
 
@@ -281,12 +281,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
             <p>Online Doctor Consultation • Accredited Odisha Hospitals</p>
@@ -296,12 +296,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
           {/* Floating WhatsApp Button */}
@@ -310,12 +310,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
       </footer>
@@ -325,12 +325,12 @@ function AppRoutes() {
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center p-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-black font-bold text-xs shadow-2xl shadow-emerald-500/30 transition-transform hover:scale-105"
       >
         <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
           <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.22L2 22l4.92-1.56A9.95 9.95 0 1 0 12.03 2zm5.8 14.11c-.25.7-1.44 1.34-1.99 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.38-5.15-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.1.94 2.25.08.15.13.33.02.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.07.13.07.73-.18 1.43z" />
         </svg>
-        <span className="hidden sm:inline">WhatsApp Us</span>
+        
       </a>
     </div>
   );
