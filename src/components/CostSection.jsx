@@ -121,7 +121,7 @@ export default function CostSection() {
         </div>
 
         {/* Our Service Fee & How to Proceed */}
-        <div className="mt-14 grid lg:grid-cols-12 gap-8 items-stretch">
+        {/* <div className="mt-14 grid lg:grid-cols-12 gap-8 items-stretch">
           <div className="lg:col-span-5 p-8 rounded-3xl bg-neutral-900/75 backdrop-blur-md border border-neutral-800 flex flex-col justify-between">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
@@ -199,7 +199,7 @@ export default function CostSection() {
               ))}
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

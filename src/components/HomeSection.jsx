@@ -15,7 +15,12 @@ import {
   BookOpen,
   ChevronDown,
   FileText,
+  X,
+  Building2,
+  Sparkles,
+  CalendarCheck,
 } from 'lucide-react';
+import { HOSPITALS, HOTELS } from '../data/medicalData';
 
 export default function HomeSection({ onQuickSubmit }) {
   const [form, setForm] = useState({
@@ -26,6 +31,14 @@ export default function HomeSection({ onQuickSubmit }) {
   });
   const [submitted, setSubmitted] = useState(false);
   const [openFaq, setOpenFaq] = useState(0);
+  const [showBookModal, setShowBookModal] = useState(false);
+  const [hotelTier, setHotelTier] = useState('All');
+  const [selectedBookingHospital, setSelectedBookingHospital] = useState(null);
+  const [selectedBookingHotel, setSelectedBookingHotel] = useState(null);
+  const [bookingConfirmed, setBookingConfirmed] = useState(false);
+
+  const filteredHotels =
+    hotelTier === 'All' ? HOTELS : HOTELS.filter((h) => h.tier === hotelTier);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -41,6 +54,8 @@ export default function HomeSection({ onQuickSubmit }) {
       id="home"
       className="relative bg-transparent text-white overflow-hidden"
     >
+     
+
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           {/* Left Content */}
@@ -64,6 +79,17 @@ export default function HomeSection({ onQuickSubmit }) {
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setShowBookModal(true);
+                  setBookingConfirmed(false);
+                }}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-cyan-500/25 cursor-pointer"
+              >
+                <CalendarCheck className="w-4 h-4" />
+                Book Now
+              </button>
               <Link
                 to="/hospitals"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm transition-colors shadow-lg"
@@ -150,7 +176,7 @@ export default function HomeSection({ onQuickSubmit }) {
                       required
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                      placeholder="+91 98100 00000"
+                      placeholder="+91 78479 33957"
                       className="w-full px-3.5 py-2.5 rounded-lg bg-black/60 border border-neutral-700 text-white placeholder-neutral-500 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500"
                     />
                   </div>
@@ -586,6 +612,234 @@ export default function HomeSection({ onQuickSubmit }) {
           ))}
         </div>
       </div>
+
+      {/* Book Now Modal: Hospitals + Hotels (Premium, Medium, Low) */}
+      {showBookModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 overflow-y-auto">
+          <div className="relative w-full max-w-5xl bg-neutral-950 border border-neutral-800 rounded-2xl shadow-2xl max-h-[90vh] flex flex-col overflow-hidden">
+            {/* Modal Header */}
+            <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-800 bg-neutral-900/70">
+              <div>
+                <h2 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
+                  <CalendarCheck className="w-5 h-5 text-cyan-400" />
+                  Book Hospital &amp; Recovery Hotel
+                </h2>
+                <p className="text-xs text-neutral-400">
+                  Select an accredited hospital and choose a Premium, Medium, or Low-budget hotel stay.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowBookModal(false)}
+                aria-label="Close booking modal"
+                className="p-2 rounded-lg text-neutral-400 hover:text-white hover:bg-neutral-800 transition-colors cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+
+            {/* Modal Body */}
+            <div className="p-6 overflow-y-auto space-y-8">
+              {bookingConfirmed ? (
+                <div className="py-12 text-center space-y-4">
+                  <CheckCircle2 className="w-14 h-14 text-emerald-400 mx-auto" />
+                  <h3 className="text-2xl font-bold text-white">Booking Request Received!</h3>
+                  <p className="text-sm text-neutral-300 max-w-md mx-auto">
+                    Our Odisha Care Desk has received your preference
+                    {selectedBookingHospital ? ` for ${selectedBookingHospital.name}` : ''}
+                    {selectedBookingHotel ? ` with stay at ${selectedBookingHotel.name} (${selectedBookingHotel.tier})` : ''}.
+                    We will contact you within 2 hours to finalize your appointment and stay.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setShowBookModal(false)}
+                    className="px-6 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-colors cursor-pointer"
+                  >
+                    Done
+                  </button>
+                </div>
+              ) : (
+                <>
+                  {/* 1. All Hospitals List */}
+                  <div>
+                    <div className="flex items-center justify-between mb-3">
+                      <h3 className="text-base font-bold text-white flex items-center gap-2">
+                        <Building2 className="w-4 h-4 text-cyan-400" />
+                        1. All Accredited Hospitals ({HOSPITALS.length})
+                      </h3>
+                      {selectedBookingHospital && (
+                        <span className="text-xs text-emerald-400 font-medium">
+                          Selected: {selectedBookingHospital.name}
+                        </span>
+                      )}
+                    </div>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                      {HOSPITALS.map((hospital) => {
+                        const isSelected = selectedBookingHospital?.id === hospital.id;
+                        return (
+                          <button
+                            key={hospital.id}
+                            type="button"
+                            onClick={() => setSelectedBookingHospital(hospital)}
+                            className={`text-left p-4 rounded-xl border transition-all cursor-pointer ${
+                              isSelected
+                                ? 'bg-cyan-500/15 border-cyan-400 shadow-lg shadow-cyan-500/10'
+                                : 'bg-neutral-900/70 border-neutral-800 hover:border-neutral-700'
+                            }`}
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <h4 className="text-sm font-bold text-white leading-snug">
+                                {hospital.name}
+                              </h4>
+                              <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-400 shrink-0">
+                                <Star className="w-3.5 h-3.5 fill-amber-400" />
+                                {hospital.googleRating}
+                              </span>
+                            </div>
+                            <p className="text-xs text-neutral-400 mt-1 flex items-center gap-1">
+                              <MapPin className="w-3 h-3 text-cyan-400" />
+                              {hospital.city}, {hospital.state}
+                            </p>
+                            <div className="flex flex-wrap gap-1 mt-2">
+                              {hospital.specialties.slice(0, 3).map((spec) => (
+                                <span
+                                  key={spec}
+                                  className="px-2 py-0.5 rounded-md bg-neutral-800 text-[10px] text-neutral-300"
+                                >
+                                  {spec}
+                                </span>
+                              ))}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  {/* 2. Hotel Lists with Premium, Medium, Low */}
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                      <div>
+                        <h3 className="text-base font-bold text-white flex items-center gap-2">
+                          <Hotel className="w-4 h-4 text-emerald-400" />
+                          2. Patient &amp; Attendant Hotels
+                        </h3>
+                        {selectedBookingHotel && (
+                          <span className="text-xs text-emerald-400 font-medium">
+                            Selected: {selectedBookingHotel.name} ({selectedBookingHotel.tier})
+                          </span>
+                        )}
+                      </div>
+
+                      {/* Tier Filter */}
+                      <div className="flex flex-wrap gap-2">
+                        {['All', 'Premium', 'Medium', 'Low'].map((tier) => (
+                          <button
+                            key={tier}
+                            type="button"
+                            onClick={() => setHotelTier(tier)}
+                            className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                              hotelTier === tier
+                                ? 'bg-emerald-500 text-slate-950'
+                                : 'bg-neutral-900 text-neutral-300 border border-neutral-800 hover:border-neutral-700'
+                            }`}
+                          >
+                            {tier === 'Low' ? 'Low / Budget' : tier}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                      {filteredHotels.map((hotel) => {
+                        const isSelected = selectedBookingHotel?.id === hotel.id;
+                        const tierBadgeColor =
+                          hotel.tier === 'Premium'
+                            ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                            : hotel.tier === 'Medium'
+                              ? 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30'
+                              : 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';
+
+                        return (
+                          <button
+                            key={hotel.id}
+                            type="button"
+                            onClick={() => setSelectedBookingHotel(hotel)}
+                            className={`text-left p-4 rounded-xl border transition-all cursor-pointer ${
+                              isSelected
+                                ? 'bg-emerald-500/15 border-emerald-400 shadow-lg shadow-emerald-500/10'
+                                : 'bg-neutral-900/70 border-neutral-800 hover:border-neutral-700'
+                            }`}
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <span
+                                className={`px-2 py-0.5 rounded-full text-[10px] font-bold border ${tierBadgeColor}`}
+                              >
+                                {hotel.tier}
+                              </span>
+                              <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-400">
+                                <Star className="w-3.5 h-3.5 fill-amber-400" />
+                                {hotel.rating}
+                              </span>
+                            </div>
+                            <h4 className="text-sm font-bold text-white mt-2">{hotel.name}</h4>
+                            <p className="text-xs text-cyan-300 font-semibold mt-1">
+                              {hotel.pricePerNight} <span className="text-neutral-400 font-normal">/ night</span>
+                            </p>
+                            <p className="text-[11px] text-neutral-400 mt-1">{hotel.distance}</p>
+                            <div className="flex flex-wrap gap-1 mt-2.5">
+                              {hotel.amenities.slice(0, 2).map((item) => (
+                                <span
+                                  key={item}
+                                  className="px-2 py-0.5 rounded-md bg-neutral-800 text-[10px] text-neutral-300"
+                                >
+                                  {item}
+                                </span>
+                              ))}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                </>
+              )}
+            </div>
+
+            {/* Modal Footer */}
+            {!bookingConfirmed && (
+              <div className="px-6 py-4 border-t border-neutral-800 bg-neutral-900/70 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <p className="text-xs text-neutral-400">
+                  {selectedBookingHospital
+                    ? `Hospital: ${selectedBookingHospital.name}`
+                    : 'Select a hospital'}
+                  {' • '}
+                  {selectedBookingHotel
+                    ? `Hotel: ${selectedBookingHotel.name} (${selectedBookingHotel.tier})`
+                    : 'Select a hotel (optional)'}
+                </p>
+                <div className="flex items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setShowBookModal(false)}
+                    className="px-4 py-2 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-neutral-200 text-xs font-semibold transition-colors cursor-pointer"
+                  >
+                    Cancel
+                  </button>
+                  <button
+                    type="button"
+                    disabled={!selectedBookingHospital}
+                    onClick={() => setBookingConfirmed(true)}
+                    className="px-5 py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 disabled:opacity-40 disabled:cursor-not-allowed text-slate-950 text-xs font-bold transition-all cursor-pointer"
+                  >
+                    Confirm Booking Request
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

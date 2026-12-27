@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useNavigate, useLocation, Link } from 'react-router-dom';
+import { Sparkles, Building2, Hotel } from 'lucide-react';
 import Navbar from './components/Navbar';
 import HomeSection from './components/HomeSection';
 import AboutSection from './components/AboutSection';
@@ -9,36 +10,46 @@ import DoctorsSection from './components/DoctorsSection';
 import HospitalDetailPage from './components/HospitalDetailPage';
 import TestimonialsSection from './components/TestimonialsSection';
 import ContactSection from './components/ContactSection';
+import TermsPage from './components/TermsPage';
+import PrivacyPage from './components/PrivacyPage';
 
 const ROUTE_META = {
   '/': {
-    title: 'MedCare Global | Online Doctor Consultation & Top Odisha Hospitals',
+    title: 'AveniqoGlobal | Online Doctor Consultation & Top Odisha Hospitals',
     description:
       'Consult top specialists online, compare Odisha hospitals by Google rating, and get transparent treatment cost estimates within 24 hours.',
   },
   '/about': {
-    title: 'About Us | MedCare Global',
-    description: 'Learn how MedCare Global connects patients with NABH & JCI accredited hospitals in Odisha.',
+    title: 'About Us | AveniqoGlobal',
+    description: 'Learn how AveniqoGlobal connects patients with NABH & JCI accredited hospitals in Odisha.',
   },
   '/hospitals': {
-    title: 'Top Odisha Hospitals by Google Rating | MedCare Global',
+    title: 'Top Odisha Hospitals by Google Rating | AveniqoGlobal',
     description: 'Browse and compare top-rated hospitals in Bhubaneswar and Cuttack, Odisha.',
   },
   '/doctors': {
-    title: 'Top Specialists & Doctors in Odisha | MedCare Global',
+    title: 'Top Specialists & Doctors in Odisha | AveniqoGlobal',
     description: 'Consult senior doctors from AIIMS, Apollo, KIMS, SUM Ultimate, and Manipal in Odisha.',
   },
   '/cost': {
-    title: 'Department-Wise Treatment Costs | MedCare Global',
+    title: 'Department-Wise Treatment Costs | AveniqoGlobal',
     description: 'Compare transparent procedure costs across Cardiology, Oncology, Orthopedics, and Neurology.',
   },
   '/patient-stories': {
-    title: 'Verified Patient Stories & Testimonials | MedCare Global',
+    title: 'Verified Patient Stories & Testimonials | AveniqoGlobal',
     description: 'Read real recovery stories from patients who consulted specialists online.',
   },
   '/contact': {
-    title: 'Contact & Book Online Consultation | MedCare Global',
+    title: 'Contact & Book Online Consultation | AveniqoGlobal',
     description: 'Schedule your free online doctor consultation with our 24/7 care team.',
+  },
+  '/terms': {
+    title: 'Terms & Conditions | AveniqoGlobal',
+    description: 'Read the Terms & Conditions for using AveniqoGlobal consultation and booking services.',
+  },
+  '/privacy': {
+    title: 'Privacy Policy | AveniqoGlobal',
+    description: 'Learn how AveniqoGlobal collects, uses, and protects your personal and medical inquiry data.',
   },
 };
 
@@ -50,7 +61,7 @@ function AppRoutes() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     const meta = ROUTE_META[location.pathname] || {
-      title: 'Hospital Profile | MedCare Global',
+      title: 'Hospital Profile | AveniqoGlobal',
       description: 'Detailed hospital profile, Google rating, specialists, and facilities in Odisha.',
     };
     document.title = meta.title;
@@ -77,7 +88,7 @@ function AppRoutes() {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 rounded-full bg-emerald-500/10 blur-3xl animate-pulse-glow" />
         {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -89,6 +100,42 @@ function AppRoutes() {
         
       </a>
     </div>
+
+      {/* Continuous Advertisement Ticker */}
+      <div className="relative z-20 w-full bg-gradient-to-r from-cyan-500/15 via-emerald-500/15 to-cyan-500/15 border-y border-cyan-500/30 py-2.5 overflow-hidden">
+        <div className="animate-marquee whitespace-nowrap flex items-center gap-10 text-xs sm:text-sm font-medium text-cyan-200">
+          <span className="inline-flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-amber-400 shrink-0" />
+            <strong className="text-white">SPECIAL OFFER:</strong> Free Online Doctor Consultation &amp; 24-Hour Treatment Cost Estimate across Odisha’s Top Hospitals!
+          </span>
+          <span className="text-cyan-500">•</span>
+          <span className="inline-flex items-center gap-2">
+            <Building2 className="w-4 h-4 text-emerald-400 shrink-0" />
+            NABH &amp; JCI Accredited Partners: AIIMS, Apollo, KIMS, SUM Ultimate &amp; Manipal Bhubaneswar
+          </span>
+          <span className="text-cyan-500">•</span>
+          <span className="inline-flex items-center gap-2">
+            <Hotel className="w-4 h-4 text-cyan-400 shrink-0" />
+            Patient Recovery Stays: Premium, Medium &amp; Budget Hotels near Hospitals + 24/7 Airport Pickup
+          </span>
+          <span className="text-cyan-500">•</span>
+          {/* Duplicate for seamless continuous loop */}
+          <span className="inline-flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-amber-400 shrink-0" />
+            <strong className="text-white">SPECIAL OFFER:</strong> Free Online Doctor Consultation &amp; 24-Hour Treatment Cost Estimate across Odisha’s Top Hospitals!
+          </span>
+          <span className="text-cyan-500">•</span>
+          <span className="inline-flex items-center gap-2">
+            <Building2 className="w-4 h-4 text-emerald-400 shrink-0" />
+            NABH &amp; JCI Accredited Partners: AIIMS, Apollo, KIMS, SUM Ultimate &amp; Manipal Bhubaneswar
+          </span>
+          <span className="text-cyan-500">•</span>
+          <span className="inline-flex items-center gap-2">
+            <Hotel className="w-4 h-4 text-cyan-400 shrink-0" />
+            Patient Recovery Stays: Premium, Medium &amp; Budget Hotels near Hospitals + 24/7 Airport Pickup
+          </span>
+        </div>
+      </div>
 
       <Navbar />
 
@@ -108,6 +155,8 @@ function AppRoutes() {
           <Route path="/cost" element={<CostSection />} />
           <Route path="/patient-stories" element={<TestimonialsSection />} />
           <Route path="/contact" element={<ContactSection preselectedHospital={selectedHospital} />} />
+          <Route path="/terms" element={<TermsPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
         </Routes>
       </main>
 
@@ -117,7 +166,7 @@ function AppRoutes() {
             {/* 1. Brand & Overview */}
             <div className="space-y-3">
               <h3 className="text-lg font-bold text-white">
-                MedCare <span className="text-cyan-400">Global</span>
+                Aveniqo <span className="text-cyan-400">Global</span>
               </h3>
               <p className="text-xs text-neutral-400 leading-relaxed">
                 Connecting patients worldwide with Odisha’s top NABH &amp; JCI accredited hospitals
@@ -126,7 +175,7 @@ function AppRoutes() {
               </p>
               {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -152,7 +201,7 @@ function AppRoutes() {
               </ul>
               {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -176,7 +225,7 @@ function AppRoutes() {
               </ul>
               {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -194,13 +243,13 @@ function AppRoutes() {
               <h4 className="text-sm font-bold text-white mb-3">Odisha Care Desk</h4>
               <ul className="space-y-2 text-xs text-neutral-400">
                 <li>Bhubaneswar &amp; Cuttack, Odisha, India</li>
-                <li>24/7 Helpline: +91 98100 00000</li>
-                <li>Email: care@medcareglobal.example</li>
+                <li>24/7 Helpline: +91 78479 33957</li>
+                <li>Email: care@Aveniqoglobal.example</li>
                 <li>Support: 24/7 Video &amp; WhatsApp Desk</li>
               </ul>
               {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -214,7 +263,7 @@ function AppRoutes() {
     </div>
             {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -228,7 +277,15 @@ function AppRoutes() {
     </div>
 
           <div className="mt-10 pt-6 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
-            <p>© {new Date().getFullYear()} MedCare Global. All rights reserved.</p>
+            <div className="flex flex-wrap items-center gap-4">
+              <p>© {new Date().getFullYear()} AveniqoGlobal. All rights reserved.</p>
+              <Link to="/terms" className="text-neutral-400 hover:text-cyan-400 transition-colors">
+                Terms &amp; Conditions
+              </Link>
+              <Link to="/privacy" className="text-neutral-400 hover:text-cyan-400 transition-colors">
+                Privacy Policy
+              </Link>
+            </div>
             <div className="flex items-center gap-4">
               <a
                 href="https://facebook.com"
@@ -277,7 +334,7 @@ function AppRoutes() {
               </a>
               {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -292,7 +349,7 @@ function AppRoutes() {
             <p>Online Doctor Consultation • Accredited Odisha Hospitals</p>
             {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -306,7 +363,7 @@ function AppRoutes() {
     </div>
           {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"
@@ -321,7 +378,7 @@ function AppRoutes() {
       </footer>
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919810000000"
+        href="https://wa.me/917847933957"
         target="_blank"
         rel="noreferrer"
         aria-label="Chat on WhatsApp"

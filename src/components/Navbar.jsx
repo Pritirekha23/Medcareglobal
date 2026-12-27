@@ -26,7 +26,7 @@ export default function Navbar() {
               <Stethoscope className="w-5 h-5" />
             </div>
             <div className="leading-tight">
-              <span className="font-bold text-lg text-white tracking-tight">MedCare</span>
+              <span className="font-bold text-lg text-white tracking-tight">Aveniqo</span>
               <span className="text-cyan-400 font-bold text-lg">Global</span>
               <p className="text-[11px] text-neutral-400 -mt-0.5">Online Consultation &amp; Care</p>
             </div>

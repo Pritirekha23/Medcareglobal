@@ -57,7 +57,7 @@ export default function ContactSection({ preselectedHospital }) {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">24/7 Helpline</p>
-                  <p className="text-sm text-neutral-400">+91 98100 00000 (Odisha &amp; Global Desk)</p>
+                  <p className="text-sm text-neutral-400">+91 78479 33957 (Odisha &amp; Global Desk)</p>
                 </div>
               </div>
 
@@ -77,7 +77,7 @@ export default function ContactSection({ preselectedHospital }) {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Email Support</p>
-                  <p className="text-sm text-neutral-400">care@medcareglobal.example</p>
+                  <p className="text-sm text-neutral-400">care@Aveniqoglobal.example</p>
                 </div>
               </div>
 
@@ -149,7 +149,7 @@ export default function ContactSection({ preselectedHospital }) {
                         type="tel"
                         value={form.phone}
                         onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                        placeholder="+91 98100 00000"
+                        placeholder="+91 78479 33957"
                         className="w-full px-4 py-2.5 rounded-xl border border-neutral-700 bg-black/60 text-white placeholder-neutral-500 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500"
                       />
                     </div>
