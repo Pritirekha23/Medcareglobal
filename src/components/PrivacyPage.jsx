@@ -51,7 +51,7 @@ export default function PrivacyPage() {
             <p>
               You may request access to, correction of, or deletion of your personal information at
               any time by contacting our care team at{' '}
-              <span className="text-cyan-400">care@Aveniqoglobal.example</span>.
+              <span className="text-cyan-400">aveniqoglobal.com</span>.
             </p>
           </div>
         </div>

@@ -12,6 +12,7 @@ import TestimonialsSection from './components/TestimonialsSection';
 import ContactSection from './components/ContactSection';
 import TermsPage from './components/TermsPage';
 import PrivacyPage from './components/PrivacyPage';
+import BookNowPage from './components/BookNowPage';
 
 const ROUTE_META = {
   '/': {
@@ -50,6 +51,10 @@ const ROUTE_META = {
   '/privacy': {
     title: 'Privacy Policy | AveniqoGlobal',
     description: 'Learn how AveniqoGlobal collects, uses, and protects your personal and medical inquiry data.',
+  },
+  '/book-now': {
+    title: 'Book Hospital & Hotel | AveniqoGlobal',
+    description: 'Browse live Odisha hospitals and Premium, Medium, and Budget hotels.',
   },
 };
 
@@ -157,6 +162,7 @@ function AppRoutes() {
           <Route path="/contact" element={<ContactSection preselectedHospital={selectedHospital} />} />
           <Route path="/terms" element={<TermsPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/book-now" element={<BookNowPage />} />
         </Routes>
       </main>
 
@@ -244,7 +250,7 @@ function AppRoutes() {
               <ul className="space-y-2 text-xs text-neutral-400">
                 <li>Bhubaneswar &amp; Cuttack, Odisha, India</li>
                 <li>24/7 Helpline: +91 78479 33957</li>
-                <li>Email: care@Aveniqoglobal.example</li>
+                <li>Email: aveniqoglobal.com</li>
                 <li>Support: 24/7 Video &amp; WhatsApp Desk</li>
               </ul>
               {/* Floating WhatsApp Button */}

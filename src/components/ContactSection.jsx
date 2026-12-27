@@ -77,7 +77,7 @@ export default function ContactSection({ preselectedHospital }) {
                 </div>
                 <div>
                   <p className="text-sm font-bold text-white">Email Support</p>
-                  <p className="text-sm text-neutral-400">care@Aveniqoglobal.example</p>
+                  <p className="text-sm text-neutral-400">aveniqoglobal.com</p>
                 </div>
               </div>
 

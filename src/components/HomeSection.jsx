@@ -79,17 +79,13 @@ export default function HomeSection({ onQuickSubmit }) {
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">
-              <button
-                type="button"
-                onClick={() => {
-                  setShowBookModal(true);
-                  setBookingConfirmed(false);
-                }}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-cyan-500/25 cursor-pointer"
+              <Link
+                to="/book-now"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-emerald-400 hover:from-cyan-300 hover:to-emerald-300 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-cyan-500/25"
               >
                 <CalendarCheck className="w-4 h-4" />
                 Book Now
-              </button>
+              </Link>
               <Link
                 to="/hospitals"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold text-sm transition-colors shadow-lg"

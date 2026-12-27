@@ -63,7 +63,7 @@ export default function TermsPage() {
             <h2 className="text-lg font-bold text-white mb-2">6. Contact Us</h2>
             <p>
               For questions regarding these Terms &amp; Conditions, please contact our Odisha Care
-              Desk at <span className="text-cyan-400">care@Aveniqoglobal.example</span> or call{' '}
+              Desk at <span className="text-cyan-400">aveniqoglobal.com</span> or call{' '}
               <span className="text-cyan-400">+91 78479 33957</span>.
             </p>
           </div>
